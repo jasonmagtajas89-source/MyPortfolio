@@ -3,63 +3,179 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jason Magtajas - Portfolio</title>
-    <!-- FontAwesome Free Icon Pack -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Portfolio of Jason Magtajas — BS Information Systems student specializing in backend web development, ESP32/BLE IoT systems, hardware diagnostics, and CRM operations.">
+    <title>Jason Magtajas | Information Systems &amp; Web Development Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <header class="header">
+    <nav class="navbar" aria-label="Primary Navigation">
+        <div class="nav-inner">
+            <a href="#top" class="nav-brand">JM<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="#capstone" class="nav-link">Capstone</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" id="top">
+        <header class="header reveal">
+            <div class="status-pill">
+                <span class="status-dot"></span> Open to OJT / Internship Opportunities
+            </div>
             <div class="profile-image">
                 <img src="images/image_of_me.jpg" alt="Jason Magtajas" class="avatar">
             </div>
-            <p class="intro">Hi, I'm <strong class="highlight">Jason Magtajas</strong>.<br>An Information Systems graduating student skilled in backend web development, hardware diagnostics, and CRM operations.</p>
+            <h1 class="hero-title">Hi, I'm <span class="highlight">Jason Magtajas</span></h1>
+            <p class="hero-subtitle">BS Information Systems Student &bull; Programmer &amp; Systems Analyst</p>
+            <p class="intro">
+                Based in Bacolod City, Philippines. I build backend web applications, embedded IoT solutions, and reliable IT workflows—combining PHP/MySQL and ESP32 development with hands-on hardware diagnostics and award-winning customer support experience.
+            </p>
+            <div class="hero-actions">
+                <a href="#capstone" class="btn btn-primary"><i class="fa-solid fa-microchip"></i> View Capstone</a>
+                <a href="https://github.com/jasonmagtajas89-source" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/jason-magtajas-2a1098273" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
         </header>
 
         <main>
-            <section class="section">
-                <h2 class="section-title"><i class="fa-solid fa-briefcase icon"></i> Experience</h2>
-                <div class="card">
-                    <h3>Customer Service Representative <span class="year">Ubiquity</span></h3>
-                    <p>Managed incoming calls, resolved inquiries through active troubleshooting, and documented interactions in CRM systems to maintain comprehensive support records.</p>
-                </div>
-                <div class="card">
-                    <h3>Service Crew Member <span class="year">McDonald's</span></h3>
-                    <p>Maintained 100% order accuracy and composure while efficiently handling high-volume customer transactions in a fast-paced environment.</p>
-                </div>
+            <section class="section reveal" id="capstone">
+                <h2 class="section-title"><i class="fa-solid fa-laptop-code icon"></i> Featured Capstone Project</h2>
+                <article class="card featured-card">
+                    <div class="card-header">
+                        <div>
+                            <h3>Faculty Class Attendance Using BLE Technology</h3>
+                            <p class="role-meta">Role: <strong>Programmer &amp; Systems Analyst</strong></p>
+                        </div>
+                        <span class="badge">Capstone Project</span>
+                    </div>
+
+                    <div class="awards-row">
+                        <span class="award-badge"><i class="fa-solid fa-trophy"></i> 2nd Best Capstone Project Paper</span>
+                        <span class="award-badge"><i class="fa-solid fa-award"></i> 2nd Best Capstone Project Presenter</span>
+                    </div>
+
+                    <ul class="bullet-list">
+                        <li>Architected and deployed an automated wireless faculty attendance tracking system powered by <strong>ESP32 microcontrollers</strong> and Bluetooth Low Energy (BLE) beacon scanning.</li>
+                        <li>Engineered the relational database schema and backend endpoints in <strong>PHP and MySQL</strong> to capture, validate, and display real-time attendance logs in a web portal.</li>
+                        <li>Integrated OCR-assisted data workflows and resolved C++ firmware compilation issues, hardware-to-server latency, and database synchronization bottlenecks during pilot testing.</li>
+                        <li>Authored complete SDLC documentation, system flowcharts, functional specifications, and cost-benefit analyses for panel defense.</li>
+                    </ul>
+
+                    <div class="card-tags">
+                        <span class="mini-tag">PHP</span>
+                        <span class="mini-tag">MySQL</span>
+                        <span class="mini-tag">ESP32</span>
+                        <span class="mini-tag">C++ / BLE</span>
+                        <span class="mini-tag">Systems Analysis</span>
+                        <span class="mini-tag">SDLC</span>
+                    </div>
+                </article>
             </section>
 
-            <section class="section">
-                <h2 class="section-title"><i class="fa-solid fa-laptop-code icon"></i> Featured Project</h2>
-                <div class="card">
-                    <h3>BLE Attendance Monitoring System <span class="badge">Capstone</span></h3>
-                    <p>Designed and deployed a wireless attendance tracking portal using ESP32 microcontrollers and Bluetooth Low Energy scanning. Engineered the backend architecture using PHP and MySQL to capture and render real-time telemetry data.</p>
-                </div>
+            <section class="section reveal" id="experience">
+                <h2 class="section-title"><i class="fa-solid fa-briefcase icon"></i> Work Experience</h2>
+                <article class="card">
+                    <div class="card-header">
+                        <div>
+                            <h3>Customer Service Representative</h3>
+                            <p class="role-meta">Ubiquity &bull; Bacolod City</p>
+                        </div>
+                        <span class="year">Jun 2021 – May 2022</span>
+                    </div>
+
+                    <div class="awards-row">
+                        <span class="award-badge"><i class="fa-solid fa-star"></i> Multiple Performance Incentives &amp; Top Performer Recognitions</span>
+                    </div>
+
+                    <ul class="bullet-list">
+                        <li>Handled high-volume inbound customer inquiries while consistently exceeding quality assurance, resolution speed, and customer satisfaction benchmarks.</li>
+                        <li>Diagnosed account and service issues using structured troubleshooting workflows and documented detailed interaction logs in enterprise CRM tools.</li>
+                        <li>Earned multiple performance-based incentives and commendations for reliability, composure under pressure, and first-contact resolution accuracy.</li>
+                    </ul>
+                </article>
             </section>
 
-            <section class="section">
+            <section class="section reveal" id="education">
+                <h2 class="section-title"><i class="fa-solid fa-graduation-cap icon"></i> Education</h2>
+                <article class="card">
+                    <div class="card-header">
+                        <div>
+                            <h3>Bachelor of Science in Information Systems (BSIS)</h3>
+                            <p class="role-meta">Carlos Hilado Memorial State University &bull; Negros Occidental</p>
+                        </div>
+                        <span class="year">Expected Mid-2027</span>
+                    </div>
+                    <p class="card-note">
+                        <strong>Relevant Coursework:</strong> Systems Analysis &amp; Design, Database Management Systems, Web Programming, Systems Administration, Computer Hardware Architecture.
+                    </p>
+                </article>
+            </section>
+
+            <section class="section reveal" id="skills">
                 <h2 class="section-title"><i class="fa-solid fa-layer-group icon"></i> Technical Skills</h2>
-                <div class="skills-container">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">PHP & MySQL</span>
-                    <span class="skill-tag">HTML & CSS</span>
-                    <span class="skill-tag">WordPress</span>
-                    <span class="skill-tag">Hardware Diagnostics</span>
-                    <span class="skill-tag">ESP32 & C++</span>
-                    <span class="skill-tag">CRM Management</span>
-                    <span class="skill-tag">PC Assembly</span>
+                <div class="skills-grid">
+                    <div class="skill-group-card">
+                        <h3><i class="fa-solid fa-code"></i> Backend &amp; Web</h3>
+                        <div class="skills-container">
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">HTML5 &amp; CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">WordPress</span>
+                            <span class="skill-tag">Webflow</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group-card">
+                        <h3><i class="fa-solid fa-microchip"></i> IoT &amp; Embedded</h3>
+                        <div class="skills-container">
+                            <span class="skill-tag">ESP32</span>
+                            <span class="skill-tag">C++ Firmware</span>
+                            <span class="skill-tag">Bluetooth Low Energy</span>
+                            <span class="skill-tag">OCR Integration</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group-card">
+                        <h3><i class="fa-solid fa-screwdriver-wrench"></i> IT &amp; Hardware</h3>
+                        <div class="skills-container">
+                            <span class="skill-tag">Hardware Diagnostics</span>
+                            <span class="skill-tag">PC Assembly</span>
+                            <span class="skill-tag">Windows &amp; Linux OS</span>
+                            <span class="skill-tag">BIOS Configuration</span>
+                            <span class="skill-tag">Basic Networking</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group-card">
+                        <h3><i class="fa-solid fa-diagram-project"></i> Systems &amp; Operations</h3>
+                        <div class="skills-container">
+                            <span class="skill-tag">Systems Analysis</span>
+                            <span class="skill-tag">SDLC Documentation</span>
+                            <span class="skill-tag">CRM &amp; Ticketing</span>
+                            <span class="skill-tag">Git &amp; GitHub</span>
+                        </div>
+                    </div>
                 </div>
             </section>
         </main>
 
-        <footer class="footer">
+        <footer class="footer reveal" id="contact">
             <h2 class="footer-title">Let's Connect</h2>
+            <p class="footer-subtitle">Available for OJT / Internship roles in Web Development, Systems Analysis, or IT Support.</p>
             <div class="links-container">
-                <a href="https://github.com/jasonmagtajas89-source" target="_blank" class="btn"><i class="fa-brands fa-github"></i> GitHub</a>
-                <a href="https://linkedin.com/in/jason-magtajas-2a1098273" target="_blank" class="btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-                <a href="#" id="email-btn" class="btn"><i class="fa-solid fa-envelope"></i> Email Me</a>
+                <a href="https://github.com/jasonmagtajas89-source" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/jason-magtajas-2a1098273" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <button type="button" id="email-btn" class="btn" data-email="jasonmagtajas89@gmail.com"><i class="fa-solid fa-envelope"></i> Copy Email</button>
+                <a href="mailto:jasonmagtajas89@gmail.com" class="btn"><i class="fa-solid fa-paper-plane"></i> Send Mail</a>
             </div>
+            <p class="copyright">&copy; <span id="current-year">2026</span> Jason Magtajas &bull; Bacolod City, Philippines</p>
         </footer>
     </div>
 
